@@ -44,7 +44,7 @@ export const LoginScreen: React.FC<LoginScreenProps> = ({ onLogin }) => {
               roleLabel: 'Kıdemli Saha Teknisyeni',
               email: 'ahmet.yilmaz@servispro.com.tr',
               companyName: 'ServisPro Teknik A.Ş.',
-              phone: '+90 532 100 44 78',
+              phone: '+90 539 497 40 91',
             }
           : {
               name: 'Murat Kaya',
@@ -52,7 +52,7 @@ export const LoginScreen: React.FC<LoginScreenProps> = ({ onLogin }) => {
               roleLabel: 'Servis Operasyon Yöneticisi',
               email: 'murat.kaya@servispro.com.tr',
               companyName: 'ServisPro Teknik A.Ş.',
-              phone: '+90 532 100 44 00',
+              phone: '+90 539 497 40 91',
             }
       );
     }, 350);

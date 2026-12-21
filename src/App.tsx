@@ -50,7 +50,7 @@ import { QrCodeImage } from './components/QrCodeImage';
 
 type Tab = 'home' | 'customers' | 'machines' | 'inventory';
 
-const STORAGE_KEY = 'servispro_demo_state_v1';
+const STORAGE_KEY = 'servispro_demo_state_v2';
 
 function daysBetween(targetIso: string) {
   const now = new Date('2026-12-21T12:00:00');
@@ -233,7 +233,7 @@ export function App() {
         roleLabel: 'Kıdemli Saha Teknisyeni',
         email: 'ahmet.yilmaz@servispro.com.tr',
         companyName: 'ServisPro Teknik A.Ş.',
-        phone: '+90 532 100 44 78',
+        phone: '+90 539 497 40 91',
       });
     }
   };
